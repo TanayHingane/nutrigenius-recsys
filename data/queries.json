@@ -1,0 +1,12 @@
+[
+  {"query":"quick Maharashtrian breakfast","relevant":["poha","thalipeeth","misal","sabudana"]},
+  {"query":"South Indian breakfast","relevant":["idli","dosa","upma"]},
+  {"query":"chickpea curry","relevant":["chana"]},
+  {"query":"cucumber tomato salad","relevant":["chole","moong","kachumber"]},
+  {"query":"one pot rice","relevant":["khichdi","pulao"]},
+  {"query":"cardamom dessert","relevant":["kheer","sheera"]},
+  {"query":"yogurt drink","relevant":["lassi","chaas"]},
+  {"query":"tomato bean curry","relevant":["rajma","chana"]},
+  {"query":"lentil rice comfort food","relevant":["khichdi"]},
+  {"query":"spinach cottage cheese","relevant":["palak"]}
+]
