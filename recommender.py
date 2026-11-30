@@ -22,9 +22,9 @@ class Recommender:
 
         self.vectorizer = TfidfVectorizer()
         self.tokenize = self.vectorizer.build_analyzer()
-        documents = [f"{recipe.name} {recipe.description}" for recipe in self.recipes]
-        self.matrix = self.vectorizer.fit_transform(documents)
-        self.tokens = [set(self.tokenize(document)) for document in documents]
+        self.documents = [f"{recipe.name} {recipe.description}" for recipe in self.recipes]
+        self.matrix = self.vectorizer.fit_transform(self.documents)
+        self.tokens = [set(self.tokenize(document)) for document in self.documents]
 
     def rank(self, query: str, limit: int = 5, method: str = "tfidf"):
         if method == "keyword":

@@ -1,12 +1,600 @@
 [
-  {"query":"quick Maharashtrian breakfast","relevant":["poha","thalipeeth","misal","sabudana"]},
-  {"query":"South Indian breakfast","relevant":["idli","dosa","upma"]},
-  {"query":"chickpea curry","relevant":["chana"]},
-  {"query":"cucumber tomato salad","relevant":["chole","moong","kachumber"]},
-  {"query":"one pot rice","relevant":["khichdi","pulao"]},
-  {"query":"cardamom dessert","relevant":["kheer","sheera"]},
-  {"query":"yogurt drink","relevant":["lassi","chaas"]},
-  {"query":"tomato bean curry","relevant":["rajma","chana"]},
-  {"query":"lentil rice comfort food","relevant":["khichdi"]},
-  {"query":"spinach cottage cheese","relevant":["palak"]}
+  {
+    "query": "quick Maharashtrian breakfast",
+    "relevant": [
+      "poha",
+      "thalipeeth",
+      "misal",
+      "sabudana"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "South Indian breakfast",
+    "relevant": [
+      "idli",
+      "dosa",
+      "upma"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "chickpea curry",
+    "relevant": [
+      "chana"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "cucumber tomato salad",
+    "relevant": [
+      "chole",
+      "moong",
+      "kachumber"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "one pot rice",
+    "relevant": [
+      "khichdi",
+      "pulao"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "cardamom dessert",
+    "relevant": [
+      "kheer",
+      "sheera"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "yogurt drink",
+    "relevant": [
+      "lassi",
+      "chaas"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "tomato bean curry",
+    "relevant": [
+      "rajma",
+      "chana"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "lentil rice comfort food",
+    "relevant": [
+      "khichdi"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "query": "spinach cottage cheese",
+    "relevant": [
+      "palak"
+    ],
+    "split": "dev",
+    "category": "v1"
+  },
+  {
+    "split": "dev",
+    "category": "ingredient",
+    "query": "chickpea flour snack",
+    "relevant": [
+      "dhokla",
+      "fafda",
+      "muthiya",
+      "kothimbir"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "regional",
+    "query": "Gujarati snacks",
+    "relevant": [
+      "dabeli",
+      "dhokla",
+      "fafda",
+      "muthiya",
+      "handvo"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "regional",
+    "query": "Kerala breakfast",
+    "relevant": [
+      "appam",
+      "puttu"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "ingredient",
+    "query": "mustard greens",
+    "relevant": [
+      "saag"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "ingredient",
+    "query": "black lentils and cream",
+    "relevant": [
+      "dalmakhani"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "regional",
+    "query": "Mumbai street food",
+    "relevant": [
+      "vada",
+      "pavbhaji",
+      "bhel"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "intent",
+    "query": "frozen milk dessert",
+    "relevant": [
+      "kulf"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "ingredient",
+    "query": "cauliflower stuffed flatbread",
+    "relevant": [
+      "gobi"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "intent",
+    "query": "fried snacks with onion",
+    "relevant": [
+      "pakora",
+      "kothimbir"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "intent",
+    "query": "steamed vegetable dumplings",
+    "relevant": [
+      "momos"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "ingredient",
+    "query": "basmati cumin",
+    "relevant": [
+      "jeerarice"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "regional",
+    "query": "Bengali sweets",
+    "relevant": [
+      "rasgulla",
+      "sandesh"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "intent",
+    "query": "sour rice with peanuts",
+    "relevant": [
+      "tamarindrice",
+      "lemonrice"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "ingredient",
+    "query": "tangy coconut fish",
+    "relevant": [
+      "fishcurry"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "intent",
+    "query": "warm spiced tea",
+    "relevant": [
+      "masalachai"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "intent",
+    "query": "savory fermented pancake",
+    "relevant": [
+      "dosa",
+      "appam",
+      "uttapam"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "ingredient",
+    "query": "grilled chicken with ginger marinade",
+    "relevant": [
+      "chickentikka"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "regional",
+    "query": "Karnataka lentil dishes",
+    "relevant": [
+      "kosambari",
+      "bisibele"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "intent",
+    "query": "bread with spiced potatoes inside",
+    "relevant": [
+      "paratha",
+      "vada",
+      "dabeli"
+    ]
+  },
+  {
+    "split": "dev",
+    "category": "intent",
+    "query": "something icy with mango",
+    "relevant": [
+      "aampanna",
+      "lassi"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "fenugreek whole wheat bread",
+    "relevant": [
+      "thepla"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "bottle gourd steamed dumplings",
+    "relevant": [
+      "muthiya"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "regional",
+    "query": "winter vegetable Gujarati stew",
+    "relevant": [
+      "undhiyu"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "a crispy snack shaped like a triangle",
+    "relevant": [
+      "samosa"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "okra and onions",
+    "relevant": [
+      "bhindi"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "smoky mashed aubergine",
+    "relevant": [
+      "baingan"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "coconut jaggery dumplings",
+    "relevant": [
+      "modak"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "chilled or frozen reduced milk dessert",
+    "relevant": [
+      "basundi",
+      "kulf"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "regional",
+    "query": "Maharashtrian sweet dishes",
+    "relevant": [
+      "modak",
+      "puran"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "kidney beans tomato curry",
+    "relevant": [
+      "rajma"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "something to drink with fermented carrots",
+    "relevant": [
+      "kanji"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "mint cilantro sauce",
+    "relevant": [
+      "mintchutney"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "regional",
+    "query": "Goan specialties with coconut",
+    "relevant": [
+      "fishcurry",
+      "solkadhi"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "cool minty raw mango beverage",
+    "relevant": [
+      "aampanna"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "paneer and peas gravy",
+    "relevant": [
+      "matarpaneer"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "potato peas tomato curry",
+    "relevant": [
+      "aloomatar"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "cheese cubes grilled after marinating",
+    "relevant": [
+      "tikka"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "grilled yogurt chicken",
+    "relevant": [
+      "chickentikka"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "tomato cream chicken",
+    "relevant": [
+      "butterchicken"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "cottage cheese balls in syrup",
+    "relevant": [
+      "rasgulla"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "carrot ghee milk",
+    "relevant": [
+      "halwa"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "regional",
+    "query": "Andhra breakfast crepe",
+    "relevant": [
+      "pesarattu"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "yogurt saffron dessert",
+    "relevant": [
+      "shrikhand"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "lemonade with black salt",
+    "relevant": [
+      "nimbu"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "cabbage coconut stir fry",
+    "relevant": [
+      "thoran"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "ash gourd black eyed peas",
+    "relevant": [
+      "olan"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "vegetables served in coconut yogurt",
+    "relevant": [
+      "avial"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "tamarind pepper tomato broth",
+    "relevant": [
+      "rasam"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "lentil stew with tamarind and vegetables",
+    "relevant": [
+      "sambar",
+      "bisibele"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "regional",
+    "query": "Punjabi yogurt and fritters",
+    "relevant": [
+      "kadhi"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "cumin potatoes turmeric",
+    "relevant": [
+      "aloojeera"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "baby potatoes yogurt gravy",
+    "relevant": [
+      "dum"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "creamy cashew sauce with cheese",
+    "relevant": [
+      "butterpaneer",
+      "kofta"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "grated coconut tempered rice",
+    "relevant": [
+      "coconutrice"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "savory rice and split mung stew",
+    "relevant": [
+      "khichdi",
+      "pongal",
+      "bisibele"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "puffed rice with tamarind",
+    "relevant": [
+      "bhel"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "pomegranate peanut potato bun",
+    "relevant": [
+      "dabeli"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "regional",
+    "query": "Maharashtrian besan main dish",
+    "relevant": [
+      "pitla",
+      "zunka"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "ingredient",
+    "query": "stuffed baby eggplants peanut",
+    "relevant": [
+      "bharli"
+    ]
+  },
+  {
+    "split": "test",
+    "category": "intent",
+    "query": "fried syrup-soaked swirls",
+    "relevant": [
+      "jalebi"
+    ]
+  }
 ]

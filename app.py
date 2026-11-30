@@ -4,7 +4,7 @@ from fastapi import FastAPI, Query
 
 from recommender import Recommender
 
-app = FastAPI(title="NutriGenius Recipe Search", version="0.1.0")
+app = FastAPI(title="NutriGenius Recipe Search", version="0.2.0")
 engine = Recommender()
 
 
