@@ -2,6 +2,8 @@
 
 Search a curated catalog of 96 Indian recipes. This project compares keyword overlap, TF-IDF, and pretrained sentence embeddings on 70 manually labeled queries, with a Next.js search demo and FastAPI for the lexical rankers.
 
+[Live demo](https://nutrigenius-recsys.onrender.com) · [API docs](https://nutrigenius-recsys.onrender.com/docs)
+
 ## V2 benchmark
 
 Results on 40 held-out queries. The other 30 queries form the development split and include the 10 original v1 queries.
