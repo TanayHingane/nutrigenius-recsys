@@ -3,9 +3,9 @@ main { width: min(100% - 2rem, 58rem); margin: auto; padding-bottom: 3rem; }
 .search, .options, .examples, .method { display: flex; align-items: center; gap: .75rem; }
 a { color: #28553a; text-underline-offset: .2em; }
 .hero { padding: clamp(2.5rem, 7vw, 5rem) 0 1.8rem; }
-h1, h2 { font-family: Georgia, serif; font-weight: 500; }
+h1, h2 { font-weight: 500; }
 h1 { font-size: clamp(3rem, 9vw, 6.6rem); line-height: .95; letter-spacing: -.055em; margin: 0; }
-h1 em { color: #2c6946; }
+.hero h1 em { color: #2c6946; font-family: var(--font-yatra-one); font-style: normal; font-weight: 400; }
 h2 { font-size: clamp(1.6rem, 4vw, 2.15rem); margin: 0; }
 p { line-height: 1.6; }
 .hero > p { max-width: 34rem; margin: 1.35rem 0 2rem; }

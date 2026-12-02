@@ -3,7 +3,7 @@
 .docs-intro h1 {
   margin: 0;
   color: var(--nutri-green);
-  font: 500 clamp(2.75rem, 7vw, 5rem)/1 Georgia, serif;
+  font: 500 clamp(2.75rem, 7vw, 5rem)/1 var(--font-work-sans);
   letter-spacing: -.045em;
 }
 .docs-intro p { line-height: 1.6; }
@@ -12,7 +12,6 @@
 .swagger-ui .opblock-tag, .swagger-ui section.models h4 {
   color: var(--nutri-ink);
   border-color: var(--nutri-line);
-  font-family: Georgia, serif;
 }
 .swagger-ui .opblock.opblock-get { background: var(--nutri-panel); border-color: #7b9d85; }
 .swagger-ui .opblock.opblock-get .opblock-summary { border-color: #7b9d85; }
@@ -22,3 +21,6 @@
 .swagger-ui section.models { border-color: #b7c9b7; background: #fffdf7; }
 .swagger-ui .scheme-container { background: transparent; box-shadow: none; padding: 0; margin: 0; }
 .swagger-ui :focus-visible { outline: 2px solid var(--nutri-green); outline-offset: 2px; }
+
+/* Swagger sets its own fonts on individual controls and response panels. */
+.swagger-ui, .swagger-ui * { font-family: var(--font-work-sans) !important; }

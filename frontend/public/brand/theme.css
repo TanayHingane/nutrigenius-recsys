@@ -11,7 +11,7 @@
   --nutri-panel: #e4ecdf;
   background: var(--nutri-paper);
   color: var(--nutri-ink);
-  font-family: system-ui, sans-serif;
+  font-family: var(--font-work-sans);
 }
 body { margin: 0; }
 .site-header {
@@ -35,7 +35,7 @@ body { margin: 0; }
   text-decoration: none;
   font-weight: 650;
 }
-.site-brand { gap: .45rem; font-family: Georgia, serif; font-size: 1.25rem; }
+.site-brand { gap: .45rem; font-family: var(--font-yatra-one); font-size: 1.25rem; font-weight: 400; }
 .site-brand img { display: block; flex: none; }
 .site-links { gap: .25rem; }
 .site-links a { padding: .52rem .62rem; border-radius: .45rem; font-size: .85rem; }
