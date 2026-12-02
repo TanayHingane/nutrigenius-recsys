@@ -1,15 +1,6 @@
-:root {
-  color-scheme: light;
-  background: #f7f3e8;
-  color: #222f26;
-  font-family: system-ui, sans-serif;
-}
 * { box-sizing: border-box; }
-body { margin: 0; }
 main { width: min(100% - 2rem, 58rem); margin: auto; padding-bottom: 3rem; }
-header, nav, .search, .options, .examples, .method { display: flex; align-items: center; gap: .75rem; }
-header { justify-content: space-between; border-bottom: 1px solid #d5d8c9; padding: 1.35rem 0; }
-nav { gap: 1.1rem; }
+.search, .options, .examples, .method { display: flex; align-items: center; gap: .75rem; }
 a { color: #28553a; text-underline-offset: .2em; }
 .hero { padding: clamp(2.5rem, 7vw, 5rem) 0 1.8rem; }
 h1, h2 { font-family: Georgia, serif; font-weight: 500; }

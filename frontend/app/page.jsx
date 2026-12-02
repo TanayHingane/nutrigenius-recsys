@@ -31,13 +31,6 @@ export default function Home() {
 
   return (
     <main>
-      <header>
-        <strong>NutriGenius</strong>
-        <nav aria-label="Project links">
-          <a href="/docs">API docs</a>
-          <a href="https://github.com/TanayHingane/nutrigenius-recsys">GitHub ↗</a>
-        </nav>
-      </header>
       <section className="hero">
         <h1>Find an Indian<br /><em>recipe.</em></h1>
         <p>Search by dish, ingredient, or craving. Switch rankers to see what each brings to the top.</p>

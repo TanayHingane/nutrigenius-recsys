@@ -12,6 +12,7 @@ COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py recommender.py ./
 COPY data/recipes.csv data/
+COPY --from=frontend /build/public/brand frontend/public/brand/
 COPY --from=frontend /build/out frontend/out/
 ENV PORT=8000
 EXPOSE 8000
