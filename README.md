@@ -1,8 +1,12 @@
 # NutriGenius Recipe Search
 
-Search a curated catalog of 96 Indian recipes. This project compares keyword overlap, TF-IDF, and pretrained sentence embeddings on 70 manually labeled queries, with a Next.js search demo and FastAPI for the lexical rankers.
+[![NutriGenius Recipe Search. Benchmark scores and dataset size are listed below.](docs/social-preview.png)](https://nutrigenius-recsys.onrender.com)
 
-[Live demo](https://nutrigenius-recsys.onrender.com) · [API docs](https://nutrigenius-recsys.onrender.com/docs)
+Can a search engine find **samosa** from “a crispy snack shaped like a triangle”? On this query, MiniLM ranked it first and both lexical rankers missed it. Across the held-out set, **TF-IDF had the highest Precision@5**, with a median ranking time of **0.391 ms** in one CPU run.
+
+[Try the live demo](https://nutrigenius-recsys.onrender.com) · [API docs](https://nutrigenius-recsys.onrender.com/docs) · [Reproduce the results](#reproduce-the-results)
+
+The benchmark covers **96 Indian recipes and 70 manually labeled queries**. The live demo lets you switch between keyword overlap and TF-IDF. MiniLM is available in the offline benchmark. The demo is hosted on Render’s free tier, so the first request after inactivity can take longer.
 
 ## V2 benchmark
 
@@ -24,6 +28,8 @@ TF-IDF led overall. The differences are small on this hand-labeled dataset, and 
 Use Python 3.11 or later.
 
 ```bash
+git clone https://github.com/TanayHingane/nutrigenius-recsys.git
+cd nutrigenius-recsys
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-embeddings.txt
@@ -81,3 +87,9 @@ GitHub Actions runs the API tests, both lexical benchmark splits, and the Next.j
 | `app.py` | FastAPI service and static demo hosting |
 | `frontend/` | Next.js search interface |
 | `tests/` | API regression checks |
+
+## Suggest a benchmark query
+
+Try a regional spelling, ingredient synonym, or indirect description in the demo. If a match is missing, [open an issue](https://github.com/TanayHingane/nutrigenius-recsys/issues/new) with the query, ranker, actual result, and the recipe you expected. This helps identify useful additions to the benchmark.
+
+If you use the benchmark as a reference, consider starring the repository so you can find it again.
