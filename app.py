@@ -1,10 +1,13 @@
+from pathlib import Path
 from typing import Annotated, Literal
 
 from fastapi import FastAPI, Query
 
+from fastapi.staticfiles import StaticFiles
+
 from recommender import Recommender
 
-app = FastAPI(title="NutriGenius Recipe Search", version="0.2.0")
+app = FastAPI(title="NutriGenius Recipe Search", version="0.3.0")
 engine = Recommender()
 
 
@@ -22,3 +25,13 @@ def recommend(
             for recipe, score in engine.rank(query, limit, method)
         ],
     }
+
+
+@app.get("/healthz", include_in_schema=False)
+def health():
+    return {"status": "ok"}
+
+
+frontend = Path(__file__).resolve().parent / "frontend" / "out"
+if frontend.is_dir():
+    app.mount("/", StaticFiles(directory=frontend, html=True), name="demo")

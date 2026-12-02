@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: nutrigenius-recsys
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz

@@ -1,6 +1,6 @@
 # NutriGenius Recipe Search
 
-Search a curated catalog of 96 Indian recipes. This project compares keyword overlap, TF-IDF, and pretrained sentence embeddings on 70 manually labeled queries, with a FastAPI endpoint for the lexical rankers.
+Search a curated catalog of 96 Indian recipes. This project compares keyword overlap, TF-IDF, and pretrained sentence embeddings on 70 manually labeled queries, with a Next.js search demo and FastAPI for the lexical rankers.
 
 ## V2 benchmark
 
@@ -37,15 +37,35 @@ Precision@5 divides relevant hits by five, even when fewer results are returned.
 
 The recipe descriptions and query labels were written for this demo. Query texts are disjoint between splits, and both splits search the same catalog. Many queries have only one labeled relevant recipe, which caps their Precision@5 at 0.20. The benchmark is small and the relevance labels may omit valid matches, so the scores measure agreement with this fixture.
 
-## Try the API locally
+## Run the demo locally
+
+Use Python 3.11+ and Node.js 24. From the repository root, with your Python environment active:
 
 ```bash
 python -m pip install -r requirements.txt
+npm ci --prefix frontend
+npm run build --prefix frontend
 python -m uvicorn app:app --reload
+```
+
+Open [the search demo](http://127.0.0.1:8000/) or [the interactive API docs](http://127.0.0.1:8000/docs). The demo starts with TF-IDF because it led the held-out benchmark. The API keeps keyword overlap as its default and accepts either lexical method.
+
+```bash
 curl "http://127.0.0.1:8000/recommend?query=quick%20Maharashtrian%20breakfast&limit=3&method=tfidf"
 ```
 
-[Interactive API docs](http://127.0.0.1:8000/docs) are available while the server is running. The endpoint accepts `keyword` (the default) or `tfidf`. MiniLM is available in the benchmark.
+The Python service can also run by itself. With the frontend built, FastAPI serves the static Next.js export and API on the same origin.
+
+## Deployment and checks
+
+The root Dockerfile builds one service for the frontend and API. For Render, use the included `render.yaml` Blueprint or create a Docker web service from this repository and set its health check to `/healthz`. The service binds to the port supplied by the host.
+
+```bash
+docker build -t nutrigenius-recsys .
+docker run --rm -p 8000:8000 nutrigenius-recsys
+```
+
+GitHub Actions runs the API tests, both lexical benchmark splits, and the Next.js production build. MiniLM is available through the separate reproduction commands above.
 
 ## Repository layout
 
@@ -56,4 +76,6 @@ curl "http://127.0.0.1:8000/recommend?query=quick%20Maharashtrian%20breakfast&li
 | `recommender.py` | Keyword and TF-IDF rankers |
 | `embeddings.py` | Optional pretrained MiniLM ranker |
 | `evaluate.py` | Per-split, per-category, and per-query evaluation |
-| `app.py` | FastAPI service |
+| `app.py` | FastAPI service and static demo hosting |
+| `frontend/` | Next.js search interface |
+| `tests/` | API regression checks |
